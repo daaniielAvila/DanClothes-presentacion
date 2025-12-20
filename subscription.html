@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suscripción | DanClothes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#catalog">Catálogo</a>
+                <a href="community.html">Comunidad</a>
+                <a href="subscription.html" class="active">Suscripción</a>
+            </div>
+
+            <div class="nav-icons">
+
+                <a href="#" id="cart-toggle" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <header class="subscription-hero section">
+        <div class="container">
+            <div class="sub-hero-content" data-aos="fade-up">
+                <h1>Tu Estilista Personal, <br><span class="highlight">En Una Caja</span></h1>
+                <p>Recibe cada mes una selección curada de prendas premium adaptadas a tu estilo único. Sin compromisos.
+                </p>
+                <a href="#pricing" class="btn btn-primary">Ver Planes</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="value-prop section">
+        <div class="container">
+            <div class="value-grid">
+                <div class="value-item" data-aos="fade-up">
+                    <i class="fas fa-gem"></i>
+                    <h3>Calidad Premium</h3>
+                    <p>Solo trabajamos con los mejores materiales y marcas exclusivas.</p>
+                </div>
+                <div class="value-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-magic"></i>
+                    <h3>Curación Personal</h3>
+                    <p>Nuestros estilistas seleccionan prendas basándose en tu perfil.</p>
+                </div>
+                <div class="value-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-undo"></i>
+                    <h3>Devoluciones Gratis</h3>
+                    <p>¿No te gusta algo? Devuélvelo gratis y solo paga por lo que te quedas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Elige tu Plan</h2>
+                <p>Flexibilidad total para tu estilo</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="flip-left">
+                    <div class="pricing-header">
+                        <h3>Essential</h3>
+                        <div class="price">19.99€<span>/mes</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 2 Prendas Básicas</li>
+                            <li><i class="fas fa-check"></i> Acceso a Comunidad</li>
+                            <li><i class="fas fa-check"></i> Envío Estándar</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block subscribe-btn" data-plan="Essential"
+                            data-price="19.99">Elegir Essential</button>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured" data-aos="flip-up">
+                    <div class="popular-tag">Más Popular</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="price">39.99€<span>/mes</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 4 Prendas Premium</li>
+                            <li><i class="fas fa-check"></i> 1 Accesorio Exclusivo</li>
+                            <li><i class="fas fa-check"></i> Envío Prioritario</li>
+                        </ul>
+                        <button class="btn btn-primary btn-block subscribe-btn" data-plan="Premium"
+                            data-price="39.99">Elegir Premium</button>
+                    </div>
+                </div>
+
+                <div class="pricing-card" data-aos="flip-right">
+                    <div class="pricing-header">
+                        <h3>Elite</h3>
+                        <div class="price">59.99€<span>/mes</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Outfit Completo (6 items)</li>
+                            <li><i class="fas fa-check"></i> Acceso Anticipado</li>
+                            <li><i class="fas fa-check"></i> Regalos Sorpresa</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block subscribe-btn" data-plan="Elite"
+                            data-price="59.99">Elegir Elite</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Resolvemos tus dudas</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item" data-aos="fade-up">
+                    <h3>¿Puedo cancelar en cualquier momento?</h3>
+                    <p>Sí, no hay compromisos de permanencia. Puedes pausar o cancelar tu suscripción desde tu perfil.
+                    </p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3>¿Qué pasa si no me gusta una prenda?</h3>
+                    <p>Las devoluciones son gratuitas. Simplemente usa la etiqueta de devolución incluida en la caja.
+                    </p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3>¿Cómo saben mi talla?</h3>
+                    <p>Al registrarte completarás un perfil de estilo detallado con tus medidas y preferencias.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3>¿Hacen envíos internacionales?</h3>
+                    <p>Actualmente enviamos a toda Europa y América del Norte. Estamos expandiéndonos pronto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+                    <p>Moda premium para quienes buscan destacar.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DanClothes. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="wishlist-modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <h3>Tu Lista de Deseos</h3>
+                <button class="close-modal" id="close-wishlist"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="wishlist-items">
+                <p class="empty-cart-msg">Tu lista de deseos está vacía</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="newsletter-modal">
+        <div class="modal-content newsletter-content" data-aos="zoom-in">
+            <button class="close-modal" id="close-newsletter"><i class="fas fa-times"></i></button>
+            <div class="newsletter-body">
+                <h2>¡Únete a DanClothes!</h2>
+                <p>Suscríbete y obtén un <strong>10% de descuento</strong> en tu primera compra.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary btn-block">Suscribirme</button>
+                </form>
+                <button class="btn-link" id="no-thanks">No, gracias</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <h3>Tu Carrito</h3>
+                <button class="close-modal" id="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart-msg">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">€0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="subscription-modal">
+        <div class="modal-content checkout-modal-content">
+            <button class="close-modal" id="close-subscription"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h3>Suscribirse al Plan <span id="modal-plan-name"></span></h3>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-summary">
+                    <h4>Resumen</h4>
+                    <div class="checkout-total">
+                        <span>Total Mensual:</span>
+                        <span id="modal-plan-price">€0.00</span>
+                    </div>
+                </div>
+
+                <div class="checkout-form-section">
+                    <form id="subscription-form">
+                        <h4 style="margin-top: 20px;">Método de Pago</h4>
+                        <div class="form-group">
+                            <label>Número de Tarjeta</label>
+                            <div class="card-input-wrapper">
+                                <i class="far fa-credit-card"></i>
+                                <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expira</label>
+                                <input type="text" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" placeholder="123" maxlength="3" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 20px;">Confirmar
+                            Suscripción</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

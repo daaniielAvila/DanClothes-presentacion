@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones | DanClothes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Custom basic styles for text pages to reuse existing CSS */
+        .page-header {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-content {
+            padding: 60px 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .page-content h3 {
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .page-content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#catalog">Catálogo</a>
+                <a href="community.html">Comunidad</a>
+                <a href="subscription.html">Suscripción</a>
+            </div>
+
+            <div class="nav-icons">
+                <a href="index.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="#" id="login-toggle"><i class="far fa-user"></i></a>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Términos y Condiciones</h1>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container page-content">
+            <h3>1. Introducción</h3>
+            <p>Bienvenido a DanClothes. Al acceder a nuestro sitio web y utilizar nuestros servicios, aceptas cumplir
+                con los siguientes términos y condiciones. Por favor, léelos detenidamente.</p>
+
+            <h3>2. Uso del Sitio</h3>
+            <p>Te comprometes a utilizar nuestro sitio web únicamente con fines legales y de una manera que no infrinja
+                los derechos de, restrinja o inhiba el uso y disfrute del sitio por parte de cualquier tercero.</p>
+
+            <h3>3. Propiedad Intelectual</h3>
+            <p>Todo el contenido incluido en este sitio, como texto, gráficos, logotipos, imágenes, clips de audio,
+                descargas digitales y compilaciones de datos, es propiedad de DanClothes o de sus proveedores de
+                contenido y está protegido por las leyes de derechos de autor.</p>
+
+            <h3>4. Productos y Precios</h3>
+            <p>Nos esforzamos por describir y mostrar nuestros productos con la mayor precisión posible. Sin embargo, no
+                garantizamos que las descripciones de los productos o el contenido de este sitio sean exactos,
+                completos, fiables, actuales o libres de errores. Los precios están sujetos a cambios sin previo aviso.
+            </p>
+
+            <h3>5. Limitación de Responsabilidad</h3>
+            <p>DanClothes no será responsable de ningún daño directo, indirecto, incidental, especial o consecuente que
+                resulte del uso o la imposibilidad de uso de este sitio o de los servicios prestados.</p>
+
+            <h3>6. Cambios en los Términos</h3>
+            <p>Nos reservamos el derecho de modificar estos términos y condiciones en cualquier momento. Los cambios
+                entrarán en vigor inmediatamente después de su publicación en el sitio web.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+                    <p>Moda premium para quienes buscan destacar.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DanClothes. Todos los derechos reservados.</p>
+                <br>
+                <a href="terms.html" style="color: #888; text-decoration: none; margin-right: 15px;">Términos y
+                    Condiciones</a>
+                <a href="privacy.html" style="color: #888; text-decoration: none;">Protección de Datos</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reuse Login Modal logic if needed, simplify for now or just allow nav back -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-login"><i class="fas fa-times"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login-form-container">Iniciar Sesión</button>
+                <button class="auth-tab" data-target="register-form-container">Registrarse</button>
+            </div>
+
+            <div class="auth-form active" id="login-form-container">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+                </form>
+            </div>
+
+            <div class="auth-form" id="register-form-container">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="register-terms" required style="width: auto;">
+                        <label for="register-terms" style="margin-bottom: 0; font-size: 0.9em;">Acepto los <a
+                                href="terms.html" target="_blank">términos y condiciones</a></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

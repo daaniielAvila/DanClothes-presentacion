@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | DanClothes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        .admin-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+        }
+
+        .admin-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .admin-card h2 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .admin-card .form-group input,
+        .admin-card .form-group textarea,
+        .admin-card .form-group select,
+        .order-status-select {
+            background: #f7f7fc;
+            color: #222222;
+            border: 1px solid #bdbdbd;
+            border-radius: 8px;
+            padding: 8px 12px;
+            font-size: 1rem;
+            font-family: 'Outfit', sans-serif;
+            transition: border 0.2s;
+        }
+
+        .order-status-select:focus {
+            border-color: #111;
+            outline: none;
+        }
+
+        .admin-card .form-group input::placeholder,
+        .admin-card .form-group textarea::placeholder {
+            color: #777777;
+        }
+
+        .admin-card .form-group input,
+        .admin-card .form-group textarea {
+            border: 1px solid #e6e6e6;
+            box-shadow: none;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        td img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .status-badge {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .status-pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .status-completed {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .btn-admin {
+            background: #111;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-admin:hover {
+            background: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" style="background: white; border-bottom: 1px solid #eee;">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="color: #111;">Dan<span>Clothes</span> Admin</a>
+            <div class="nav-links">
+                <a href="index.html" style="color: #666;">Ver Sitio Web</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="admin-container">
+        <div class="admin-header">
+            <h1>Panel de Administración</h1>
+            <p>Gestiona tus productos y pedidos</p>
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="admin-card">
+                <h2><i class="fas fa-plus-circle"></i> Agregar Producto</h2>
+                <form id="add-product-form">
+                    <div class="form-group">
+                        <label>Nombre del Producto</label>
+                        <input type="text" id="prod-name" required placeholder="Ej: Camiseta Básica">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Descripción</label>
+                        <textarea id="prod-desc" rows="3" placeholder="Detalles del producto..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Precio (€)</label>
+                        <input type="number" id="prod-price" step="0.01" required placeholder="0.00">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Categoría</label>
+                        <select id="prod-category" required>
+                            <option value="hombre">Hombre</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="accesorios">Accesorios</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Stock</label>
+                        <input type="number" id="prod-stock" value="100">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Imagen</label>
+                        <input type="file" id="prod-image" accept="image/*" required>
+                    </div>
+
+                    <button type="submit" class="btn-admin" style="width: 100%;">Subir Producto</button>
+                </form>
+            </div>
+
+            <div class="lists-column">
+                <div class="admin-card" style="margin-bottom: 30px;">
+                    <h2><i class="fas fa-shopping-bag"></i> Pedidos Recientes</h2>
+                    <div style="overflow-x: auto;">
+                        <table id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Cliente</th>
+                                    <th>Total</th>
+                                    <th>Items</th>
+                                    <th>Dirección</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td colspan="6" style="text-align:center;">Cargando...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="admin-card">
+                    <h2><i class="fas fa-tshirt"></i> Inventario</h2>
+                    <div style="overflow-x: auto;">
+                        <table id="products-table">
+                            <thead>
+                                <tr>
+                                    <th>Img</th>
+                                    <th>Nombre</th>
+                                    <th>Cat.</th>
+                                    <th>Precio</th>
+                                    <th>Stock</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td colspan="5" style="text-align:center;">Cargando...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

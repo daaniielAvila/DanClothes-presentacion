@@ -1,0 +1,280 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad | DanClothes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#catalog">Catálogo</a>
+                <a href="community.html" class="active">Comunidad</a>
+                <a href="subscription.html">Suscripción</a>
+            </div>
+
+            <div class="nav-icons">
+
+                <a href="#" id="cart-toggle" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <header class="community-hero section">
+        <div class="container">
+            <div class="community-hero-content" data-aos="fade-up">
+                <h1>Diseña el Futuro de <span class="highlight">DanClothes</span></h1>
+                <p>Únete a nuestra comunidad de creadores. Sube tus diseños, vota por tus favoritos y ve cómo cobran
+                    vida.</p>
+                <button class="btn btn-primary" id="hero-upload-btn">Empezar a Crear</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="how-it-works section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>¿Cómo Funciona?</h2>
+                <p>De tu mente a nuestro catálogo</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-icon"><i class="fas fa-pencil-ruler"></i></div>
+                    <h3>1. Sube tu Diseño</h3>
+                    <p>Comparte tus bocetos o diseños digitales con la comunidad.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-icon"><i class="fas fa-vote-yea"></i></div>
+                    <h3>2. La Comunidad Vota</h3>
+                    <p>Los usuarios votan por sus favoritos. ¡Consigue apoyo!</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>3. Lo Producimos</h3>
+                    <p>Los diseños ganadores se fabrican y tú ganas una comisión.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="active-challenge section">
+        <div class="container">
+            <div class="challenge-banner" data-aos="zoom-in">
+                <div class="challenge-content">
+                    <span class="challenge-tag">Desafío del Mes</span>
+                    <h2>Estilo Urbano Retro</h2>
+                    <p>Inspírate en los 90s y crea algo único para la calle.</p>
+                    <div class="countdown">
+                        <div><span class="number">12</span><span>Días</span></div>
+                        <div><span class="number">04</span><span>Horas</span></div>
+                    </div>
+                </div>
+                <div class="challenge-img">
+                    <img src="https://cdn.pixabay.com/photo/2016/11/23/14/45/coding-1853305_960_720.jpg"
+                        alt="Challenge Theme">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="community-gallery section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Diseños Destacados</h2>
+                <p>Lo mejor de la semana</p>
+            </div>
+
+
+
+            <div class="community-grid" id="community-grid">
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-designers section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Diseñadores Top</h2>
+                <p>Conoce a los talentos del mes</p>
+            </div>
+            <div class="designers-grid">
+                <div class="designer-card" data-aos="fade-up">
+                    <div class="designer-avatar">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Designer">
+                    </div>
+                    <h3>Elena R.</h3>
+                    <p>5 Diseños Aprobados</p>
+                </div>
+                <div class="designer-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="designer-avatar">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Designer">
+                    </div>
+                    <h3>Carlos M.</h3>
+                    <p>3 Diseños Aprobados</p>
+                </div>
+                <div class="designer-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="designer-avatar">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Designer">
+                    </div>
+                    <h3>Sofia L.</h3>
+                    <p>2 Diseños Aprobados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+                    <p>Moda premium para quienes buscan destacar.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DanClothes. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal-overlay" id="newsletter-modal">
+        <div class="modal-content newsletter-content" data-aos="zoom-in">
+            <button class="close-modal" id="close-newsletter"><i class="fas fa-times"></i></button>
+            <div class="newsletter-body">
+                <h2>¡Únete a DanClothes!</h2>
+                <p>Suscríbete y obtén un <strong>10% de descuento</strong> en tu primera compra.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary btn-block">Suscribirme</button>
+                </form>
+                <button class="btn-link" id="no-thanks">No, gracias</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <h3>Tu Carrito</h3>
+                <button class="close-modal" id="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart-msg">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">0.00€</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content login-modal-content">
+            <button class="close-modal" id="close-login"><i class="fas fa-times"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login-form">Iniciar Sesión</button>
+                <button class="auth-tab" data-target="register-form">Registrarse</button>
+            </div>
+            <form id="login-form" class="auth-form active">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+            </form>
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Crear Cuenta</button>
+            </form>
+        </div>
+    </div>
+    <div class="modal-overlay" id="upload-modal">
+        <div class="modal-content login-modal-content">
+            <button class="close-modal" id="close-upload"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h3>Sube tu Diseo</h3>
+                <p>Comparte tu creatividad con la comunidad</p>
+            </div>
+            <form id="upload-design-form" class="auth-form active">
+                <div class="form-group">
+                    <label>Ttulo del Diseo</label>
+                    <input type="text" id="design-title" placeholder="Ej: Camiseta Urbana Retro" required>
+                </div>
+                <div class="form-group">
+                    <label>Descripcin</label>
+                    <textarea id="design-description" rows="4" placeholder="Describe tu diseo, inspiracin y detalles..."
+                        required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Imagen del Diseo</label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="design-file" accept="image/*" required>
+                        <label for="design-file" class="file-upload-label">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Seleccionar archivo</span>
+                        </label>
+                        <span class="file-name" id="file-name">Ningn archivo seleccionado</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Publicar Diseo</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protección de Datos | DanClothes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-content {
+            padding: 60px 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .page-content h3 {
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .page-content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="index.html#catalog">Catálogo</a>
+                <a href="community.html">Comunidad</a>
+                <a href="subscription.html">Suscripción</a>
+            </div>
+
+            <div class="nav-icons">
+                <a href="index.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="#" id="login-toggle"><i class="far fa-user"></i></a>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Política de Privacidad y Protección de Datos</h1>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container page-content">
+            <h3>1. Responsable del Tratamiento</h3>
+            <p>DanClothes es el responsable del tratamiento de los datos personales que nos proporciones. Nos
+                comprometemos a proteger su privacidad y a cumplir con las leyes de protección de datos aplicables.</p>
+
+            <h3>2. Datos que Recopilamos</h3>
+            <p>Podemos recopilar información personal como su nombre, dirección de correo electrónico, dirección postal,
+                número de teléfono y detalles de pago cuando se registra en nuestro sitio, realiza un pedido o se
+                suscribe a nuestro boletín.</p>
+
+            <h3>3. Finalidad del Tratamiento</h3>
+            <p>Utilizamos sus datos personales para procesar sus pedidos, gestionar su cuenta, enviarle comunicaciones
+                de marketing (si ha dado su consentimiento) y mejorar su experiencia en nuestro sitio web.</p>
+
+            <h3>4. Compartición de Datos</h3>
+            <p>No vendemos, intercambiamos ni transferimos sus datos personales a terceros, excepto a aquellos que nos
+                ayudan a operar nuestro sitio web o llevar a cabo nuestro negocio, siempre que dichas partes acuerden
+                mantener esta información confidencial.</p>
+
+            <h3>5. Sus Derechos</h3>
+            <p>Tiene derecho a acceder, rectificar o eliminar sus datos personales, así como a limitar u oponerse a su
+                tratamiento. Puede ejercer estos derechos enviándonos un correo electrónico a privacidad@danclothes.com.
+            </p>
+
+            <h3>6. Seguridad de los Datos</h3>
+            <p>Implementamos una variedad de medidas de seguridad para mantener la seguridad de su información personal.
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Dan<span>Clothes</span>.</a>
+                    <p>Moda premium para quienes buscan destacar.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DanClothes. Todos los derechos reservados.</p>
+                <br>
+                <a href="terms.html" style="color: #888; text-decoration: none; margin-right: 15px;">Términos y
+                    Condiciones</a>
+                <a href="privacy.html" style="color: #888; text-decoration: none;">Protección de Datos</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reuse Login Modal logic -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-login"><i class="fas fa-times"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login-form-container">Iniciar Sesión</button>
+                <button class="auth-tab" data-target="register-form-container">Registrarse</button>
+            </div>
+
+            <div class="auth-form active" id="login-form-container">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+                </form>
+            </div>
+
+            <div class="auth-form" id="register-form-container">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="register-terms" required style="width: auto;">
+                        <label for="register-terms" style="margin-bottom: 0; font-size: 0.9em;">Acepto los <a
+                                href="terms.html" target="_blank">términos y condiciones</a></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

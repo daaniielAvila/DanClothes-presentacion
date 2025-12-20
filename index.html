@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DanClothes | Moda Premium</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Dan<span>Clothes</span>.</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="active">Inicio</a>
+                <a href="#catalog">Catálogo</a>
+                <a href="community.html">Comunidad</a>
+                <a href="subscription.html">Suscripción</a>
+            </div>
+
+            <div class="nav-icons">
+                <a href="#" id="cart-toggle" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="#" id="login-toggle"><i class="far fa-user"></i></a>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <span class="hero-subtitle">Colección Exclusiva 2025</span>
+                <h1>Tu Estilo, <br> <span class="highlight">Tu Regla</span></h1>
+                <p>Descubre la moda que define quién eres. Calidad premium y diseños únicos.</p>
+                <div class="hero-btns">
+                    <a href="#catalog" class="btn btn-primary">Ver Catálogo</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                <img src="https://cdn.pixabay.com/photo/2021/01/29/14/41/wardrobe-5961193_960_720.jpg"
+                    alt="DanClothes Fashion Model">
+            </div>
+        </div>
+    </header>
+
+    <section class="brand-presentation section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Sobre DanClothes</h2>
+                <p>Más que moda, un estilo de vida</p>
+            </div>
+            <div class="brand-content" data-aos="fade-up">
+                <p>En DanClothes, creemos que la ropa es una extensión de tu personalidad. Nos dedicamos a curar las
+                    mejores prendas con materiales de alta calidad y diseños vanguardistas. Nuestra misión es ofrecerte
+                    elegancia y comodidad en cada pieza.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits-section section">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-item" data-aos="fade-up" data-aos-delay="0">
+                    <div class="benefit-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Envío Rápido</h3>
+                    <p>Recibe tus prendas favoritas en tiempo récord, directo a tu puerta.</p>
+                </div>
+                <div class="benefit-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Pago Seguro</h3>
+                    <p>Transacciones 100% protegidas con la mejor tecnología de encriptación.</p>
+                </div>
+
+                <div class="benefit-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Nuestro equipo de estilo está disponible para ayudarte en cualquier momento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nuestro Catálogo</h2>
+                <p>Explora nuestra colección</p>
+            </div>
+
+            <div class="catalog-controls" data-aos="fade-up">
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Buscar productos...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="filters">
+                    <select id="filter-category">
+                        <option value="all">Todas las Categorías</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="mujer">Mujer</option>
+                        <option value="accesorios">Accesorios</option>
+                    </select>
+                    <select id="filter-price">
+                        <option value="all">Cualquier Precio</option>
+                        <option value="low">Menos de 50€</option>
+                        <option value="mid">50€ - 100€</option>
+                        <option value="high">Más de 100€</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>Historias reales de estilo</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote">"La calidad de la ropa es impresionante. Me encanta cómo cada prenda se
+                        siente única y hecha a medida. Definitivamente mi tienda favorita."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
+                                alt="User">
+                        </div>
+                        <div class="author-info">
+                            <h4>Ana García</h4>
+                            <span>Cliente Verificado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote">"El servicio al cliente es excepcional. Tuve una duda con mi talla y me
+                        ayudaron al instante. El envío fue súper rápido."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
+                                alt="User">
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <span>Cliente Frecuente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-quote">"Diseños que no encuentras en ningún otro lado. Me encanta la sección
+                        de comunidad y poder ver cómo otros combinan las prendas."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200&auto=format&fit=crop"
+                                alt="User">
+                        </div>
+                        <div class="author-info">
+                            <h4>Miguel Torres</h4>
+                            <span>Fashion Lover</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Dan<span>Clothes</span>.</a>
+                    <p>Moda premium para quienes buscan destacar.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DanClothes. Todos los derechos reservados.</p>
+                <br>
+                <a href="terms.html" style="color: #888; text-decoration: none; margin-right: 15px;">Términos y
+                    Condiciones</a>
+                <a href="privacy.html" style="color: #888; text-decoration: none;">Protección de Datos</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-content product-modal-content">
+            <button class="close-modal" id="close-product"><i class="fas fa-times"></i></button>
+            <div class="product-details-container">
+                <div class="product-modal-image">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="product-modal-info">
+                    <span class="product-cat" id="modal-cat">Categoría</span>
+                    <h2 id="modal-title">Nombre del Producto</h2>
+                    <div class="product-price" id="modal-price">0.00€</div>
+                    <p id="modal-desc">Descripción del producto...</p>
+
+                    <div class="product-sizes">
+                        <span>Talla:</span>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="modal-add-to-cart">Añadir al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="wishlist-modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <h3>Tu Lista de Deseos</h3>
+                <button class="close-modal" id="close-wishlist"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="wishlist-items">
+                <p class="empty-cart-msg">Tu lista de deseos está vacía</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="newsletter-modal">
+        <div class="modal-content newsletter-content" data-aos="zoom-in">
+            <button class="close-modal" id="close-newsletter"><i class="fas fa-times"></i></button>
+            <div class="newsletter-body">
+                <h2>¡Únete a DanClothes!</h2>
+                <p>Suscríbete y obtén un <strong>10% de descuento</strong> en tu primera compra.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary btn-block">Suscribirme</button>
+                </form>
+                <button class="btn-link" id="no-thanks">No, gracias</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <h3>Tu Carrito</h3>
+                <button class="close-modal" id="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart-msg">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">0.00€</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-login"><i class="fas fa-times"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login-form-container">Iniciar Sesión</button>
+                <button class="auth-tab" data-target="register-form-container">Registrarse</button>
+            </div>
+
+            <div class="auth-form active" id="login-form-container">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+                </form>
+            </div>
+
+            <div class="auth-form" id="register-form-container">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="register-terms" required style="width: auto;">
+                        <label for="register-terms" style="margin-bottom: 0; font-size: 0.9em;">Acepto los <a
+                                href="terms.html" target="_blank">términos y condiciones</a></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="profile-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-profile"><i class="fas fa-times"></i></button>
+            <div class="profile-header">
+                <h3>Mi Perfil</h3>
+                <p id="profile-name">Usuario</p>
+            </div>
+            <div class="profile-actions">
+                <button class="btn btn-outline btn-block" id="view-orders-btn">Ver Pedidos</button>
+                <button class="btn btn-outline btn-block" id="edit-address-btn" style="margin-top: 10px;">Mi
+                    Dirección</button>
+                <button class="btn btn-link btn-block" id="logout-btn" style="color: #ff3b30; margin-top: 10px;">Cerrar
+                    Sesión</button>
+            </div>
+
+            <div id="orders-section" style="display: none; margin-top: 20px;">
+                <h4>Mis Pedidos</h4>
+                <div class="orders-list" id="orders-list">
+                </div>
+                <button class="btn-link back-to-profile-main" style="margin-top: 10px; font-size: 0.9rem;">&larr;
+                    Volver</button>
+            </div>
+
+            <div id="address-section" style="display: none; margin-top: 20px;">
+                <h4>Mi Dirección de Envío</h4>
+                <form id="address-form">
+                    <div class="form-group">
+                        <label>Teléfono</label>
+                        <input type="tel" id="addr-phone" placeholder="+34 600 000 000">
+                    </div>
+                    <div class="form-group">
+                        <label>Dirección</label>
+                        <input type="text" id="addr-street" placeholder="Calle, Número, Depto" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Ciudad</label>
+                        <input type="text" id="addr-city" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Código Postal</label>
+                        <input type="text" id="addr-zip" required>
+                    </div>
+                    <div class="form-group">
+                        <label>País</label>
+                        <input type="text" id="addr-country" value="España" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Guardar Dirección</button>
+                </form>
+                <button class="btn-link back-to-profile-main" style="margin-top: 10px; font-size: 0.9rem;">&larr;
+                    Volver</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-content checkout-modal-content">
+            <button class="close-modal" id="close-checkout"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h3>Finalizar Compra</h3>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-summary">
+                    <h4>Resumen del Pedido</h4>
+                    <div id="checkout-items-list">
+                    </div>
+                    <div class="checkout-total">
+                        <span>Total a Pagar:</span>
+                        <span id="checkout-total-amount">0.00€</span>
+                    </div>
+                </div>
+
+                <div class="checkout-form-section">
+                    <form id="checkout-form">
+                        <h4>Datos de Envío</h4>
+                        <div class="form-group">
+                            <label>Nombre Completo</label>
+                            <input type="text" id="checkout-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Dirección</label>
+                            <input type="text" id="checkout-address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Ciudad</label>
+                                <input type="text" id="checkout-city" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CP</label>
+                                <input type="text" id="checkout-zip" required>
+                            </div>
+                        </div>
+
+                        <h4 style="margin-top: 20px;">Método de Pago</h4>
+                        <div class="form-group">
+                            <label>Número de Tarjeta</label>
+                            <div class="card-input-wrapper">
+                                <i class="far fa-credit-card"></i>
+                                <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expira</label>
+                                <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" id="card-cvc" placeholder="123" maxlength="3" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 20px;">Pagar
+                            Ahora</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
