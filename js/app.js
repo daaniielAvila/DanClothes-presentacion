@@ -1,6 +1,6 @@
 async function loadDesigns() {
     try {
-        const response = await fetch('http://localhost:3000/api/designs');
+        const response = await fetch('http://localhost:3000/api/community/designs');
         if (response.ok) {
             const designs = await response.json();
             if (designs.length > 0) {
@@ -405,7 +405,7 @@ window.voteDesign = async (event) => {
     const currentVotes = parseInt(btn.getAttribute('data-votes') || '0', 10);
 
     try {
-        const response = await fetch(`http://localhost:3000/api/designs/${designId}/vote`, {
+        const response = await fetch(`http://localhost:3000/api/community/designs/${designId}/vote`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ userId: currentUser.id })
@@ -520,7 +520,7 @@ function setupEventListeners() {
             const password = passwordInput ? passwordInput.value : '';
 
             try {
-                const response = await fetch('http://localhost:3000/api/login', {
+                const response = await fetch('http://localhost:3000/api/auth/login', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ email, password })
@@ -562,7 +562,7 @@ function setupEventListeners() {
             }
 
             try {
-                const response = await fetch('http://localhost:3000/api/register', {
+                const response = await fetch('http://localhost:3000/api/auth/register', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ nombre_completo: name, email, password })
@@ -678,7 +678,7 @@ function setupEventListeners() {
             };
 
             try {
-                const response = await fetch('http://localhost:3000/api/update-profile', {
+                const response = await fetch('http://localhost:3000/api/auth/update-profile', {
                     method: 'PUT',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
@@ -945,7 +945,7 @@ function setupEventListeners() {
             formData.append('image', file);
 
             try {
-                const response = await fetch('http://localhost:3000/api/upload', {
+                const response = await fetch('http://localhost:3000/api/community/upload', {
                     method: 'POST',
                     body: formData
                 });
@@ -979,7 +979,7 @@ function setupEventListeners() {
 
     async function loadDesigns() {
         try {
-            const response = await fetch('http://localhost:3000/api/designs');
+            const response = await fetch('http://localhost:3000/api/community/designs');
             if (response.ok) {
                 const designs = await response.json();
 
@@ -1039,7 +1039,7 @@ function setupEventListeners() {
             if (!currentUser || !selectedPlan) return;
 
             try {
-                const response = await fetch('http://localhost:3000/api/subscribe', {
+                const response = await fetch('http://localhost:3000/api/auth/subscribe', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'

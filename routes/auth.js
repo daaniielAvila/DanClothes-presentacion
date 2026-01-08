@@ -73,7 +73,7 @@ router.post('/login', async (req, res) => {
         }
 
         const [subscriptions] = await db.query(
-            'SELECT tipo_plan FROM Suscripciones WHERE id_usuario = ? AND estado = "activa" ORDER BY fecha_fin DESC LIMIT 1',
+            "SELECT tipo_plan FROM Suscripciones WHERE id_usuario = ? AND estado = 'activa' ORDER BY fecha_fin DESC LIMIT 1",
             [user.id]
         );
 

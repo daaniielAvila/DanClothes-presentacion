@@ -10,16 +10,20 @@ const orderRoutes = require('./routes/orders');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+// Middleware global
 app.use(cors());
 app.use(express.json());
-app.use(express.static('.'));
-app.use('/diseños', express.static('diseños'));
-app.use('/productos', express.static('productos'));
 
-app.use('/api', authRoutes);
-app.use('/api', communityRoutes);
+// 1. RUTAS DE LA API (Deben ir antes que los estáticos)
+app.use('/api/auth', authRoutes);
+app.use('/api/community', communityRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
+
+// 2. ARCHIVOS ESTÁTICOS
+app.use('/diseños', express.static('diseños'));
+app.use('/productos', express.static('productos'));
+app.use(express.static('.')); // Sirve el index.html, CSS y JS frontal
 
 app.get('/', (req, res) => {
     res.send('DanClothes API is running');
